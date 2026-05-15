@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RANRAN SYSTEM | Love Protocol</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scanline overlay -->
+    <div class="scanlines"></div>
+
+    <!-- Canvas background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-bracket">[</span>
+            <span class="logo-text">RAN<span class="logo-core">RAN</span></span>
+            <span class="logo-bracket">]</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">01.首页</a></li>
+            <li><a href="#about" class="nav-link">02.关于</a></li>
+            <li><a href="#love" class="nav-link">03.爱意</a></li>
+            <li><a href="#contact" class="nav-link">04.联络</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-label">
+                <span class="label-line"></span>
+                <span class="label-text">SYSTEM ONLINE</span>
+                <span class="label-line"></span>
+            </div>
+            <h1 class="glitch-text" data-text="RANRAN">RANRAN</h1>
+            <h1 class="glitch-text secondary" data-text="FOREVER">FOREVER</h1>
+            <div class="typewriter">
+                <span class="typewriter-prefix">> </span>
+                <span id="typewriter-text"></span>
+                <span class="cursor">_</span>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1314">0</span>
+                    <span class="stat-label">FOREVER</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="99">0</span>
+                    <span class="stat-label">% LOVE</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1">0</span>
+                    <span class="stat-label">ONLY YOU</span>
+                </div>
+            </div>
+            <a href="#about" class="cta-button">
+                <span class="cta-border"></span>
+                <span class="cta-text">INITIATE LOVE</span>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span class="scroll-text">SCROLL</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">ABOUT<span class="highlight">_RANRAN</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3>唯一挚爱</h3>
+                    <p>然然是我生命中最重要的人。在这个浩瀚宇宙中，量子纠缠让我们相遇，你就是我的唯一解。每一天和你在一起，都是最美好的时光。</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                        </svg>
+                    </div>
+                    <h3>温暖光芒</h3>
+                    <p>然然的笑容像超新星爆发一样照亮我的世界。在我最低落的时候，是你给了我继续前行的能量。你就是我的光，我的方向。</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>未来同行</h3>
+                    <p>我想和然然一起走过未来的每一天。无论是星际旅行还是平凡日常，只要有你在身边，就是我最想要的人生。爱你，永远。</p>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Section -->
+    <section id="love" class="tech">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">LOVE<span class="highlight">_METRICS</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="tech-showcase">
+                <div class="tech-item">
+                    <div class="tech-ring">
+                        <div class="tech-fill" style="--percent: 100;"></div>
+                        <span class="tech-percent">100%</span>
+                    </div>
+                    <h4>LOYALTY</h4>
+                    <p>绝对忠诚</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-ring">
+                        <div class="tech-fill" style="--percent: 100;"></div>
+                        <span class="tech-percent">100%</span>
+                    </div>
+                    <h4>CARE</h4>
+                    <p>全心呵护</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-ring">
+                        <div class="tech-fill" style="--percent: 100;"></div>
+                        <span class="tech-percent">100%</span>
+                    </div>
+                    <h4>TRUST</h4>
+                    <p>完全信任</p>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-ring">
+                        <div class="tech-fill" style="--percent: 100;"></div>
+                        <span class="tech-percent">100%</span>
+                    </div>
+                    <h4>FOREVER</h4>
+                    <p>直到永远</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">CONTACT<span class="highlight">_NODE</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">TARGET</span>
+                        <span class="contact-value">RANRAN (PRIORITY ALPHA)</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">STATUS</span>
+                        <span class="contact-value online">LOVE ACTIVE</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">PROTOCOL</span>
+                        <span class="contact-value">FOREVER AND ALWAYS</span>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">SENDER_ID</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">COMM_LINK</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">LOVE_PACKET</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">TRANSMIT LOVE</span>
+                        <span class="btn-glow"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <span class="footer-logo">I ❤ RANRAN</span>
+                <span class="footer-copy">FOREVER AND EVER</span>
+            </div>
+            <div class="footer-center">
+                <div class="terminal">
+                    <span class="terminal-prompt">$</span>
+                    <span class="terminal-cmd">love_status</span>
+                    <span class="terminal-output">-- RANRAN IS MY EVERYTHING</span>
+                </div>
+            </div>
+            <div class="footer-right">
+                <span class="footer-version">LOVE v∞.∞</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
